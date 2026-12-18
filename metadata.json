@@ -1,0 +1,6 @@
+{
+  "name": "Remix Guess 15 Transports GITHUB",
+  "description": "An interactive 15-question Chinese transportation guessing game with bilingual clues, pinyin, spoken pronunciation, and custom vehicle illustrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
